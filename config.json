@@ -1,0 +1,14 @@
+{
+  "title": "Jarvis Dashboard",
+  "vault": "sample-vault",
+  "target": { "date": "2027-06-01", "label": "Jun 1, 2027", "note": "certification exam" },
+  "tracks": ["Bakery", "Podcast", "Study", "Tooling"],
+  "postedLabel": "Podcast episodes posted",
+  "notes": {
+    "budget": "Weekly Budget.md",
+    "priorities": "Active Priorities.md",
+    "daily": "01 - Daily Notes",
+    "schedule": "04 - Personal/Schedule 2027.md",
+    "posted": "07 - Podcast/Posted Episodes Log.md"
+  }
+}

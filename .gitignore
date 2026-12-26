@@ -1,0 +1,22 @@
+# Generated output (rebuilt from the vault every run)
+dashboard/index.html
+
+# Personal settings: points the dashboard at your real vault
+config.local.json
+
+# Secrets, in case any are ever added
+.env
+.env.*
+*.key
+*.pem
+
+# Obsidian app state, if a vault is opened from this folder
+.obsidian/
+
+# OS / editor clutter
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

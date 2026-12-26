@@ -1,0 +1,11 @@
+{
+  "name": "ai-agent-dashboard",
+  "version": "1.0.0",
+  "description": "A zero-dependency dashboard that reads an AI agent's Obsidian memory vault and renders a one-page status view.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node dashboard/build.js",
+    "demo": "node dashboard/build.js --vault sample-vault --date 2026-12-23"
+  }
+}
